@@ -2,6 +2,20 @@
 I'm a full-stack web developer based in Bangladesh.
 
 
+📊 **this week i spent my time on:**
+<!--START_SECTION:waka-->
+
+```txt
+TypeScript   18 hrs 30 mins  ██████████████████████▓░░   90.28 %
+Markdown     25 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.06 %
+YAML         22 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.80 %
+SCSS         20 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.66 %
+Other        18 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.53 %
+```
+
+<!--END_SECTION:waka-->
+
+
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/hamzaaryansapnil) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hamzaswapnil@gmail.com) 
 
